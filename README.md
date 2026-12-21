@@ -12,10 +12,13 @@ _Ce que dois apprendre et maitriser par la pratique un developer junior Unity_
 
 _Autant dire qu'en 2 fois 7 heures, on va devoir être sélectifs ;)-_
 
-**Utilisations des AI:**
-Comme vous empêcher d'utiliser l'AI n'a pas fonctionné les autres années, j'ai décidé de changer le format de mon cours.
+**Utilisations des AI:**   
+Le cerveux est un muscle et pour rentenir il faut pratiquer.
+Les AI ne sont donc pas conseillées pour ce cours.
 
-On va pratiquer sur un jeu pour apprendre les bases de l'informatique via Unity, dans le but d'appliquer ce que vous aurez appris dans un mini-jeu Unity.
+Je vous invite à regarder cette vidéo dans le train.
+  - [Vous apprenez à coder ? Écoutez d'abord le patron de VLC](https://www.youtube.com/watch?v=BVIrLKjYu4Q)
+
 
 **But du cours :** simuler ce jouet dans Unity avec des cubes et des ronds :
 
