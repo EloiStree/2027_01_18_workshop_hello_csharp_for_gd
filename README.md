@@ -2,16 +2,15 @@
 
 > 14 heures pour apprendre le C# à des game designers.
 
-**Challenge du cours :**  
-Créer un jeu pour pratiquer le code et apprendre aux déve
-
+**Challenge du cours :**    
+Créer un jeu pour pratiquer le code et auquel vous pourrez faire jouer les développeurs de la classe d’à côté.   
 
 **Liste des 500+ mot clées de C# :**     
 - https://github.com/EloiStree/HelloSharpForUnity3D/issues   
 - https://github.com/EloiStree/A4   
 _Ce que dois apprendre et maitriser par la pratique un developer junior Unity_  
 
-**Autant dire qu'en 2 fois 7 heures, on va devoir être sélectifs ;)-**
+_Autant dire qu'en 2 fois 7 heures, on va devoir être sélectifs ;)-_
 
 Comme vous empêcher d'utiliser l'AI n'a pas fonctionné les autres années, j'ai décidé de changer le format de mon cours.
 
