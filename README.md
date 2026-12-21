@@ -50,13 +50,11 @@ Vous pouvez la télécharger sur votre PC ou votre téléphone pour mettre en pr
 - Créons un graybox de niveau.
 - Vous voilà avec un CCC de base pour un jeu permettant d'apprendre à programmer avec des voitures.
 
-Les game designers n'ont pas beaucoup de cours de programmation.
 
-Mais connaître les bases de la programmation vous rend plus utile en entreprise en tant qu'intégrateur.
-
-Cela vous permet également de mieux communiquer avec les IA lorsque vous prototypez des esquisses chez vous.
-
-Peu importe le langage, ce sont toujours les mêmes concepts.
+**14H pas assez ?:**   
+Les game designers n'ont pas beaucoup de cours de programmation.   
+Mais connaître les bases de la programmation vous rend plus utile en entreprise en tant qu'intégrateur.   
+Cela vous permet également de mieux communiquer avec les IA lorsque vous prototypez des esquisses de gameplay.   
 
 Je me permets donc, dans ce cours, de moins me focaliser sur Unity3D, que vous apprendrez dans la formation longue, et de davantage me concentrer sur le code pendant deux jours.
 
@@ -65,3 +63,7 @@ Le but est que vous puissiez continuer à pratiquer chez vous.
 Alors, allons-y, Alonzo !
 
 Apprenons les bases 😋
+
+
+------
+
