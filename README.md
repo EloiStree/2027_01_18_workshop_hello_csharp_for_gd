@@ -1,1 +1,63 @@
-# 2027_01_18_workshop_hello_csharp_for_gd
+# Hello C# for Game Designers
+
+> 14 heures pour apprendre le C# à des game designers.
+
+**Challenge du cours :**  
+Créer un jeu pour pratiquer le code et apprendre aux développeurs du gaming à programmer ;)
+
+Liste des 500+ sujets pour maîtriser le C# en tant que Junior Developer :  
+- https://github.com/EloiStree/HelloSharpForUnity3D/issues
+
+**Autant dire qu'en 2 fois 7 heures, on va devoir être sélectifs ;)-**
+
+Comme vous empêcher d'utiliser l'AI n'a pas fonctionné les autres années, j'ai décidé de changer le format de mon cours.
+
+On va pratiquer sur un jeu pour apprendre les bases de l'informatique via Unity, dans le but d'appliquer ce que vous aurez appris dans un mini-jeu Unity.
+
+**But du cours :** simuler ce jouet dans Unity avec des cubes et des ronds :
+
+[<img width="557" height="416" alt="image" src="https://github.com/user-attachments/assets/958b010b-8a2e-4470-a6b3-7fdd622df7fe" />](https://nikolatoy.com/products/mini-programmable-metal-rc-robot-tank)
+
+https://nikolatoy.com/products/mini-programmable-metal-rc-robot-tank
+
+Avec une matrice de couleurs par-dessus :
+
+**Matrice RGB**
+
+| Matrice | RGB |
+| - | - |
+| <img width="1201" height="609" alt="image" src="https://github.com/user-attachments/assets/6e99043c-ff82-4a03-b092-f9758d704fdb" /> | [<img width="438" height="436" alt="image" src="https://github.com/user-attachments/assets/33eb47d9-6812-4d10-8556-c328260d1e73" />](https://github.com/EloiStree/2026_03_23_doc_micro_bit_sensor/issues/111) |
+
+## Draft du cours
+
+- Parlons un peu des bits et des bytes pour comprendre ce qu'est une variable.
+- Utilisons des Sliders Unity pour créer des valeurs primitives.
+- Comprenons ce qu'est une couleur RGB.
+- Faisons un petit tour des boucles avec une matrice RGB.
+- Ajoutons un script pour écouter vos messages UDP dans votre jeu et les afficher.
+- Parlons de la rotation d'une voiture à deux roues et du L298N.
+  - Créons une roue qui tourne dans Unity.
+- Raccordons vos bytes aux roues.
+- Faisons bouger une petite voiture dans votre projet Unity.
+  - Avancer / Tourner / Character Transform.
+- Raccordons vos bytes aux déplacements.
+- Ajoutons un input humain de type Boolean / Float, pour le fun.
+- Affichons la position et la rotation de votre voiture.
+- Créons un graybox de niveau.
+- Vous voilà avec un CCC de base pour un jeu permettant d'apprendre à programmer avec des voitures.
+
+Les game designers n'ont pas beaucoup de cours de programmation.
+
+Mais connaître les bases de la programmation vous rend plus utile en entreprise en tant qu'intégrateur.
+
+Cela vous permet également de mieux communiquer avec les IA lorsque vous prototypez des esquisses chez vous.
+
+Peu importe le langage, ce sont toujours les mêmes concepts.
+
+Je me permets donc, dans ce cours, de moins me focaliser sur Unity3D, que vous apprendrez dans la formation longue, et de davantage me concentrer sur le code pendant deux jours.
+
+Le but est que vous puissiez continuer à pratiquer chez vous.
+
+Alors, allons-y, Alonzo !
+
+Apprenons les bases 😋
