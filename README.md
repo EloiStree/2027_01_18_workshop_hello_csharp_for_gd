@@ -26,13 +26,7 @@ Je vous invite à regarder cette vidéo dans le train.
 
 https://nikolatoy.com/products/mini-programmable-metal-rc-robot-tank
 
-Avec une matrice de couleurs par-dessus :
 
-**Matrice RGB**
-
-| Matrice | RGB |
-| - | - |
-| <img width="1201" height="609" alt="image" src="https://github.com/user-attachments/assets/6e99043c-ff82-4a03-b092-f9758d704fdb" /> | [<img width="438" height="436" alt="image" src="https://github.com/user-attachments/assets/33eb47d9-6812-4d10-8556-c328260d1e73" />](https://github.com/EloiStree/2026_03_23_doc_micro_bit_sensor/issues/111) |
 
 ## Draft du cours
 
