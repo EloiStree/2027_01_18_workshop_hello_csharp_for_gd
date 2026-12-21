@@ -6,7 +6,7 @@
 Créer un jeu pour pratiquer le code et apprendre aux déve
 
 
-**Liste des 500+ mot clees de C# :**     
+**Liste des 500+ mot clées de C# :**     
 - https://github.com/EloiStree/HelloSharpForUnity3D/issues   
 - https://github.com/EloiStree/A4   
 _Ce que dois apprendre et maitriser par la pratique un developer junior Unity_  
