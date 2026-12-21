@@ -1,14 +1,16 @@
 Deux jours en 8 parts:
 
-- day_0/morning : Envoyer des bytes
-- day_0/before_lunch : Primitive Input et UI
-- day_0/after_lunch : Jouons avec des primitives
-- day_0/end_of_day : Jeux 1D et 2D avec les boucles
-- day_1/morning : Une roue qui tourne
-- day_1/before_lunch : Un cube qui bouge
-- day_1/after_lunch : bouger avec du code
-- day_1/end_of_day : finir le mini jeu
+**14 H:**
+- day_0/0_morning/ReadMe.md : Envoyer des bytes
+- day_0/1_before_lunch/ReadMe.md : Primitive Input et UI
+- day_0/2_after_lunch/ReadMe.md : Jouons avec des primitives
+- day_0/3_end_of_day/ReadMe.md : Jeux 1D et 2D avec les boucles
+- day_1/0_morning/ReadMe.md : Une roue qui tourne
+- day_1/1_before_lunch/ReadMe.md : Un cube qui bouge
+- day_1/2_after_lunch/ReadMe.md : bouger avec du code
+- day_1/3_end_of_day/ReadMe.md : finir le mini jeu
 
+**Steps:**
 - [ ] Parlons un peu des bits et des bytes pour comprendre ce qu'est une variable.
 - [ ] Utilisons des Sliders Unity pour créer des valeurs primitives.
 - [ ] Comprenons ce qu'est une couleur RGB.
