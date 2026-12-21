@@ -1,10 +1,26 @@
 Deux jours en 8 parts:
 
-- day_0/morning : 
-- day_0/before_lunch : 
-- day_0/after_lunch : 
-- day_0/end_of_day : 
-- day_1/morning : 
-- day_1/before_lunch : 
-- day_1/after_lunch : 
-- day_1/end_of_day : 
+- day_0/morning : Envoyer des bytes
+- day_0/before_lunch : Primitive Input et UI
+- day_0/after_lunch : Jouons avec des primitives
+- day_0/end_of_day : Jeux 1D et 2D avec les boucles
+- day_1/morning : Une roue qui tourne
+- day_1/before_lunch : Un cube qui bouge
+- day_1/after_lunch : bouger avec du code
+- day_1/end_of_day : finir le mini jeu
+
+- [ ] Parlons un peu des bits et des bytes pour comprendre ce qu'est une variable.
+- [ ] Utilisons des Sliders Unity pour créer des valeurs primitives.
+- [ ] Comprenons ce qu'est une couleur RGB.
+- [ ] Faisons un petit tour des boucles avec une matrice RGB.
+- [ ] Ajoutons un script pour écouter vos messages UDP dans votre jeu et les afficher.
+- [ ] Parlons de la rotation d'une voiture à deux roues et du L298N.
+- [ ] Créons une roue qui tourne dans Unity.
+- [ ] Raccordons vos bytes aux roues.
+- [ ] Faisons bouger une petite voiture dans votre projet Unity.
+- [ ] Avancer / Tourner / Character Transform.
+- [ ] Raccordons vos bytes aux déplacements.
+- [ ] Ajoutons un input humain de type Boolean / Float, pour le fun.
+- [ ] Affichons la position et la rotation de votre voiture.
+- [ ] Créons un graybox de niveau.
+- [ ] Vous voilà avec un CCC de base pour un jeu permettant d'apprendre à programmer avec des voitures.
