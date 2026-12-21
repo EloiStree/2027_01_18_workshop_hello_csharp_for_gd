@@ -17,7 +17,7 @@ Le cerveux est un muscle et pour rentenir il faut pratiquer.
 Les AI ne sont donc pas conseillées pour ce cours.
 
 Je vous invite à regarder cette vidéo dans le train.
-  - [Vous apprenez à coder ? Écoutez d'abord le patron de VLC](https://www.youtube.com/watch?v=BVIrLKjYu4Q)
+  - [Vous apprenez à coder ? Écoutez d'abord le patron de VLC](https://youtu.be/BVIrLKjYu4Q?t=997)
 
 
 **But du cours :** simuler ce jouet dans Unity avec des cubes et des ronds :
