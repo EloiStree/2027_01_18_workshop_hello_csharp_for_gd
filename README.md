@@ -27,6 +27,10 @@ Je vous invite à regarder cette vidéo dans le train.
 https://nikolatoy.com/products/mini-programmable-metal-rc-robot-tank
 
 
+**Code Lab TV :**    
+Je suis en train de créer une application pour pratiquer les bases de la programmation.    
+https://github.com/EloiStree/CodeLabTV     
+Vous pouvez la télécharger sur votre PC ou votre téléphone pour mettre en pratique les notions abordées au début de ce cours.   
 
 ## Draft du cours
 
