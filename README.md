@@ -69,9 +69,10 @@ Apprenons les bases 😋
 
 # Planning
 
-L'atelier se déroule sur deux jours, répartis en 8 sessions entrecoupées de pauses.
+L'atelier se déroule sur deux jours, répartis en 8 sessions entrecoupées de pauses.  
 
-Nous terminerons en mettant en pratique tout ce que nous aurons appris à travers la création de notre propre mini-jeu en C# !
+Le but est de pratiquer le code C# avant de terminer le jeu ou d'apprendre Unity3D.   
+J'ai découpé le travail en petites étapes pour que l'on puisse finir avec un mini-jeu jouable.   
 
 [Consulter le planning complet](https://github.com/EloiStree/2027_01_18_workshop_hello_csharp_for_gd/blob/main/planning.md)
 
