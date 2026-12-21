@@ -77,4 +77,10 @@ J'ai découpé le travail en petites étapes pour que l'on puisse finir avec un 
 [Consulter le planning complet](https://github.com/EloiStree/2027_01_18_workshop_hello_csharp_for_gd/blob/main/planning.md)
 
 
+---
 
+**Projets annexes :**
+- [Jouer en groupe avec de l'UDP](https://github.com/EloiStree/2026_01_18_unity_nes_multi_controller)
+- [Two-Wheel Car Code](https://github.com/EloiStree/2026_04_03_upm_kid_toy_two_wheel_code)
+- [Jouet à piloter avec Mesh/UV](https://github.com/EloiStree/2026_04_02_unity_input_and_toys)
+- [Créer un jeu de cubes dans Unity](https://github.com/EloiStree/2026_04_01_unity_hello_cube)
