@@ -1,5 +1,6 @@
 Deux jours en 8 parts:
 
+**14 H:**
 - day_0/0_morning/ReadMe.md : Envoyer des bytes
 - day_0/1_before_lunch/ReadMe.md : Primitive Input et UI
 - day_0/2_after_lunch/ReadMe.md : Jouons avec des primitives
@@ -9,6 +10,7 @@ Deux jours en 8 parts:
 - day_1/2_after_lunch/ReadMe.md : bouger avec du code
 - day_1/3_end_of_day/ReadMe.md : finir le mini jeu
 
+**Steps:**
 - [ ] Parlons un peu des bits et des bytes pour comprendre ce qu'est une variable.
 - [ ] Utilisons des Sliders Unity pour créer des valeurs primitives.
 - [ ] Comprenons ce qu'est une couleur RGB.
