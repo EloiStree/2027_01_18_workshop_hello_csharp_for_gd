@@ -84,3 +84,9 @@ J'ai découpé le travail en petites étapes pour que l'on puisse finir avec un 
 - [Two-Wheel Car Code](https://github.com/EloiStree/2026_04_03_upm_kid_toy_two_wheel_code)
 - [Jouet à piloter avec Mesh/UV](https://github.com/EloiStree/2026_04_02_unity_input_and_toys)
 - [Créer un jeu de cubes dans Unity](https://github.com/EloiStree/2026_04_01_unity_hello_cube)
+
+
+
+Si vous voulez un peu de challange sur le movement:
+[<img width="478" height="578" alt="image" src="https://github.com/user-attachments/assets/bf6399e7-c382-480d-8d43-7601955efcf0" />](https://www.youtube.com/shorts/Lruz9c7bVng?t=10)
+https://www.youtube.com/shorts/Lruz9c7bVng?t=10
