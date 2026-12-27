@@ -87,6 +87,14 @@ J'ai découpé le travail en petites étapes pour que l'on puisse finir avec un 
 
 
 
+
 Si vous voulez un peu de challange sur le movement:
 [<img width="478" height="578" alt="image" src="https://github.com/user-attachments/assets/bf6399e7-c382-480d-8d43-7601955efcf0" />](https://www.youtube.com/shorts/Lruz9c7bVng?t=10)
 https://www.youtube.com/shorts/Lruz9c7bVng?t=10
+
+
+
+**Servo Dog:**   
+I would love to make a exercise with a servo dog.   
+But collision in Unity is not that simple.     
+https://github.com/EloiStree/2026_03_23_doc_micro_bit_sensor/issues/434   
