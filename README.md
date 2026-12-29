@@ -93,6 +93,12 @@ Si vous voulez un peu de challange sur le movement:
 https://www.youtube.com/shorts/Lruz9c7bVng?t=10   
 
 
+**ProtoRobot:**   
+[<img width="393" height="217" alt="image" src="https://github.com/user-attachments/assets/8219ac8e-16de-4788-85b2-96a3458c884d" />](https://github.com/EloiStree/2026_03_23_doc_micro_bit_sensor/issues/312)
+https://github.com/EloiStree/2026_03_23_doc_micro_bit_sensor/issues/312
+
+
+
 
 **Servo Dog:**   
 I would love to make a exercise with a servo dog.   
