@@ -98,9 +98,14 @@ https://www.youtube.com/shorts/Lruz9c7bVng?t=10
 https://github.com/EloiStree/2026_03_23_doc_micro_bit_sensor/issues/312
 
 
-
-
 **Servo Dog:**   
 I would love to make a exercise with a servo dog.   
 But collision in Unity is not that simple.     
 https://github.com/EloiStree/2026_03_23_doc_micro_bit_sensor/issues/434   
+
+
+**Leaf Blower Game**:
+[<img width="910" height="494" alt="{536CC913-616E-46FF-B464-03C117173594}" src="https://github.com/user-attachments/assets/7e16347a-68c7-451a-80cd-60371fcc00dc" />](https://github.com/EloiStree/2026_03_23_doc_micro_bit_sensor/issues/557)   
+https://github.com/EloiStree/2026_03_23_doc_micro_bit_sensor/issues/557   
+
+
